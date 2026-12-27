@@ -1,4 +1,4 @@
-# 3W Full Stack Internship Assignment — Mini Social Post Application
+# 3W Full Stack— Mini Social Post Application
 
 A full-stack social post application inspired by the **TaskPlanet Social Page**, built with **React**, **Node.js + Express**, **MongoDB** (strictly 2 collections: `users` and `posts`), and **Basic CSS** (no TailwindCSS).
 
